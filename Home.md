@@ -47,7 +47,7 @@ Class/ID:  bookman; Function:  make the font family Bookman;
 
 Class/ID:  braggadocio; Function: Make the font family Braggadocio;
 
-Class/ID:  courier; Function:  make the font family courier;
+Class/ID:  courier; Function:  make the font family Courier;
 
 Class/ID:  desdemona; Function:  make the font family Desdemona;
 
@@ -66,7 +66,6 @@ Class/ID:  subs; Function: make the text a subscript with a smaller font size;
 Class/ID:  supl; Function:  make the text a superscript with a larger font size;
 
 Class/ID:  subl; Function:  make the text a subscript with a larger font size;  
-
 
 Class/ID:  white; Function:  make the text color white;
 
