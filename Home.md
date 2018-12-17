@@ -13,14 +13,14 @@ To use EasyFont, you must first download it.  After downloading, put it in your 
 Once you have EasyFont in your HTML, you must tell it how to style the parts of the HTML file you want the way you want them to be.  To do this, you can use either CSS classes or IDs or both.  Here are the things that all the different classes and IDs in EasyFont do:
 
 
-Class/ID: I; Function:  make the text italic;
+Class/ID: i; Function:  make the text italic;
 
 Class/ID: b; Function:  make the text bold;
 
 Class/ID:  u; Function:  make the text underlined;
 
-
 Class/ID:  tt; Function:  make the font face Lucida Console, Courier, modern, Rod, or any monospace font face (depending on which fonts are supported on the user’s computer);
+
 Class/ID:  s; Function:  make the text strikethrough;
 
 Class/ID:  o; Function:  make the text overline;
