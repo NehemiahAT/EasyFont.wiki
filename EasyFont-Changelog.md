@@ -1,5 +1,5 @@
 ## v. 2.0
-* Will not just include the 16 CSS 1–2.0 and HTML 3.2–4 colors specified by name for text colors in EasyFont, but all the X11 colors and their names (in the CSS3 specification for X11 colors and their names) plus the CSS4 color `rebeccapurple` and some other miscellaneous font styles. 
+* Does not just include the 16 CSS 1–2.0 and HTML 3.2–4 colors specified by name for text colors in EasyFont, but all the X11 colors and their names (in the CSS3 specification for X11 colors and their names) plus the CSS4 color `rebeccapurple` and some other miscellaneous font styles. 
 
 ## v. 1.9
 * Changed from the traditional English names of text colors in the styling to the specific hex codes to increase browser support. 
